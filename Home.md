@@ -1,6 +1,6 @@
 Bugs:
 * send the right days
-* read "~~lesson~~" as "Freistunde"
+* ~~read "~~lesson~~" as "Freistunde"~~
 
 Feature:
 * add for each change in vp the original teacher
