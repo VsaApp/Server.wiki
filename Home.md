@@ -1,4 +1,5 @@
 Bugs:
+* ignore changes with room "a/b/c/d"
 * send the right days
 * ~~read "~~lesson~~" as "Freistunde"~~
 
